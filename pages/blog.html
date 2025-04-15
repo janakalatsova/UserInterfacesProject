@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Blog</title>
+  <link rel="stylesheet" href="../css/globals.css" />
+  <link rel="stylesheet" href="../css/styleguide.css" />
+  <link rel="stylesheet" href="../css/blog_style.css" />
+</head>
+<body>
+<div class="blogscreen">
+  <div class="overlap-wrapper">
+    <div class="overlap-2">
+      <header class="header">
+        <a href="../index.html">
+          <img class="header-img" src="../images/logo.png" alt="logo" />
+        </a>
+
+        <div class="navigation-pill-list">
+          <div class="title-wrapper"><div class="title-4">Tutors</div></div>
+          <div class="navigation-pill-2"><div class="title-5">Contact</div></div>
+        </div>
+        <div class="header-auth">
+          <button class="button">Sign in</button>
+          <a href="register.html" class="button">Register</a>
+        </div>
+      </header>
+
+      <main>
+        <h1 class="blog-title">Latest from Our Blog</h1>
+        <div class="blog-posts">
+          <article class="blog-post">
+            <img src="/images/blog.png" alt="Online Tutoring Tips" class="blog-img" />
+            <h2 class="post-title">5 Tips for Effective Online Tutoring</h2>
+            <p class="post-excerpt">Discover the best strategies to get the most out of your online tutoring sessions.</p>
+            <div class="read-more" onclick="toggleText(this)">Read more</div>
+            <div class="full-text">
+              <p>To make the most of online tutoring, create a distraction-free space, set clear goals, and review material before each session. Use a notebook to track questions and stay active during lessons by asking for clarification.</p>
+            </div>
+          </article>
+
+          <article class="blog-post">
+            <img src="/images/blog2.png" alt="Study Schedule" class="blog-img" />
+            <h2 class="post-title">How to Build a Study Schedule That Works</h2>
+            <p class="post-excerpt">Consistency is key—learn how to plan your study sessions for maximum productivity.</p>
+            <div class="read-more" onclick="toggleText(this)">Read more</div>
+            <div class="full-text">
+              <p>Begin by assessing your available time, set realistic daily goals, and break tasks into smaller chunks. Use digital tools like calendars or planners and make time for breaks to avoid burnout.</p>
+            </div>
+          </article>
+
+          <article class="blog-post">
+            <img src="/images/blog3.png" alt="Choosing a Tutor" class="blog-img" />
+            <h2 class="post-title">Choosing the Right Tutor for Your Needs</h2>
+            <p class="post-excerpt">Not all tutors are the same—here’s how to find the perfect match for your learning style.</p>
+            <div class="read-more" onclick="toggleText(this)">Read more</div>
+            <div class="full-text">
+              <p>When selecting a tutor, consider their teaching style, experience, and how well they align with your goals. Trial sessions can help determine if it’s a good fit before committing long-term.</p>
+            </div>
+          </article>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="title-2">
+          <div class="button-list">
+            <img class="header-img" src="../images/logo.png" />
+            <img class="img" src="../images/logo-instagram.svg" />
+            <img class="img" src="img/logo-youtube.svg" />
+            <img class="img" src="img/linked-in.svg" />
+          </div>
+        </div>
+        <div class="text-link-list">
+          <div class="text-strong-wrapper">
+            <div class="div-wrapper"><div class="text-strong">About</div></div>
+          </div>
+          <div class="text-link-list-item"><div class="list-item">Who are we?</div></div>
+          <div class="text-link-list-item"><div class="list-item">Terms &amp; conditions</div></div>
+          <div class="text-link-list-item"><div class="list-item">Privacy policy</div></div>
+          <div class="text-link-list-item"><div class="list-item">Online lessons</div></div>
+          <div class="text-link-list-item"><div class="list-item">States</div></div>
+        </div>
+        <div class="text-link-list">
+          <div class="text-strong-wrapper">
+            <div class="div-wrapper"><div class="text-strong">Explore</div></div>
+          </div>
+          <div class="text-link-list-item"><div class="list-item">Languages</div></div>
+          <div class="text-link-list-item"><div class="list-item">Tutors</div></div>
+        </div>
+        <div class="text-link-list">
+          <div class="text-strong-wrapper">
+            <div class="div-wrapper"><div class="text-strong">More</div></div>
+          </div>
+          <a href="blog.html" class="text-link-list-item"><div class="list-item">Our blog</div></a>
+          <div class="text-link-list-item"><div class="list-item">Contact</div></div>
+          <div class="text-link-list-item"><div class="list-item">Q&amp;A</div></div>
+          <div class="text-link-list-item"><div class="list-item">Start your career</div></div>
+          <div class="text-link-list-item"><div class="list-item">Support</div></div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleText(el) {
+    const content = el.nextElementSibling;
+    const post = el.closest('.blog-post');
+
+    if (content.style.display === "block") {
+      content.style.display = "none";
+      el.textContent = "Read more";
+      post.classList.remove("expanded");
+    } else {
+      content.style.display = "block";
+      el.textContent = "Hide";
+      post.classList.add("expanded");
+    }
+  }
+</script>
+</body>
+</html>
