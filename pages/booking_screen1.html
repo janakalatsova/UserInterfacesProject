@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stylish Booking Calendar</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    #calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+      margin: 0 auto;
+      width: 350px;
+      max-width: 100%;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      font-weight: bold;
+      color: #fff;
+      background-color: #00796b;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .day {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 40px;
+      width: 40px;
+      font-size: 16px;
+      border-radius: 50%;
+      background-color: #f1f1f1;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .day:hover {
+      background-color: #00bfae;
+      color: white;
+    }
+
+    .day.selected {
+      background-color: #00796b;
+      color: white;
+    }
+
+    .day.disabled {
+      background-color: #e0e0e0;
+      cursor: not-allowed;
+    }
+
+    .day span {
+      font-size: 14px;
+    }
+
+    #selectedDate {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 18px;
+      color: #00796b;
+    }
+
+    .time-selection {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .time-selection input,
+    .time-selection select {
+      margin: 5px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+
+    #bookNowText {
+      margin-top: 20px;
+      background-color: #00796b;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    #bookNowText:hover {
+      background-color: #004d40;
+    }
+  </style>
+</head>
+<body>
+<div>
+  <h2>Stylish Booking Calendar</h2>
+  <div id="calendar"></div>
+  <div id="selectedDate">Selected Date: None</div>
+
+  <div class="time-selection">
+    <label for="hour">Select Time:</label>
+    <input type="number" id="hour" value="12" min="1" max="12">
+    <span>:</span>
+    <input type="number" id="minute" value="0" min="0" max="59">
+    <select id="period">
+      <option value="AM">AM</option>
+      <option value="PM">PM</option>
+    </select>
+  </div>
+
+  <button id="bookNowText">Book Now</button>
+</div>
+
+<script>
+  let selectedDate = null;
+  let selectedTime = { hour: 12, minute: 0, period: 'AM' };
+
+  // Функция для отображения календаря
+  function showCalendar() {
+    const calendar = document.getElementById('calendar');
+    calendar.innerHTML = ''; // Очистить текущий календарь
+
+    const header = document.createElement('div');
+    header.classList.add('header');
+    const daysOfWeek = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    daysOfWeek.forEach(day => {
+      const dayElement = document.createElement('div');
+      dayElement.textContent = day;
+      header.appendChild(dayElement);
+    });
+    calendar.appendChild(header);
+
+    const monthStartDate = new Date(2025, 3, 1); // Начало месяца (апрель 2025)
+    const firstDay = monthStartDate.getDay(); // Получаем день недели для первого числа месяца
+    const lastDate = new Date(2025, 3, 0).getDate(); // Получаем количество дней в месяце
+
+    let dayCount = 1;
+
+    // Отображаем пустые ячейки до первого числа месяца
+    for (let i = 0; i < firstDay; i++) {
+      const emptyCell = document.createElement('div');
+      calendar.appendChild(emptyCell);
+    }
+
+    // Отображаем дни месяца
+    for (let i = firstDay; i < 7 && dayCount <= lastDate; i++) {
+      const dayElement = document.createElement('div');
+      dayElement.classList.add('day');
+      dayElement.textContent = dayCount;
+      dayElement.addEventListener('click', () => {
+        selectedDate = new Date(2025, 3, dayCount);
+        document.getElementById('selectedDate').textContent = `${selectedDate.getDate()}/${selectedDate.getMonth() + 1}/${selectedDate.getFullYear()}`;
+        document.querySelectorAll('.day').forEach(d => d.classList.remove('selected'));
+        dayElement.classList.add('selected');
+      });
+      calendar.appendChild(dayElement);
+      dayCount++;
+    }
+
+    // Продолжаем отображать дни недели до конца месяца
+    while (dayCount <= lastDate) {
+      const row = document.createElement('div');
+      row.classList.add('row');
+      for (let i = 0; i < 7 && dayCount <= lastDate; i++) {
+        const dayElement = document.createElement('div');
+        dayElement.classList.add('day');
+        dayElement.textContent = dayCount;
+        dayElement.addEventListener('click', () => {
+          selectedDate = new Date(2025, 3, dayCount);
+          document.getElementById('selectedDate').textContent = `${selectedDate.getDate()}/${selectedDate.getMonth() + 1}/${selectedDate.getFullYear()}`;
+          document.querySelectorAll('.day').forEach(d => d.classList.remove('selected'));
+          dayElement.classList.add('selected');
+        });
+        row.appendChild(dayElement);
+        dayCount++;
+      }
+      calendar.appendChild(row);
+    }
+  }
+
+  // Обработчик для кнопки "Book Now"
+  document.getElementById('bookNowText').addEventListener('click', function() {
+    if (!selectedDate) {
+      alert('Please select a date first');
+      return;
+    }
+
+    selectedTime.hour = parseInt(document.getElementById('hour').value);
+    selectedTime.minute = parseInt(document.getElementById('minute').value);
+    selectedTime.period = document.getElementById('period').value;
+
+    let hours = selectedTime.hour;
+    if (selectedTime.period === 'PM' && hours < 12) {
+      hours += 12;
+    } else if (selectedTime.period === 'AM' && hours === 12) {
+      hours = 0;
+    }
+
+    const bookingDateTime = new Date(
+            selectedDate.getFullYear(),
+            selectedDate.getMonth(),
+            selectedDate.getDate(),
+            hours,
+            selectedTime.minute
+    );
+
+    const formattedDate = bookingDateTime.toLocaleString('en-GB', {
+      day: '2-digit',
+      month: '2-digit',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false
+    });
+
+    alert(`Booking confirmed for ${formattedDate}`);
+    console.log('Booking date and time:', formattedDate);
+  });
+
+  // Инициализация календаря при загрузке страницы
+  showCalendar();
+</script>
+</body>
+</html>

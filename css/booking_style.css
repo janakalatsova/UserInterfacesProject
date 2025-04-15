@@ -1,0 +1,349 @@
+/* globals.css */
+
+/* Общие стили */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e3e3e3;
+    color: #333;
+    display: flex;
+}
+
+/* Flexbox Layout for Header */
+.booking .header {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1713px;
+    height: 178px;
+    gap: var(--size-space-600);
+    padding: var(--size-space-800);
+    position: absolute;
+    top: 0;
+    background-color: var(--m3state-layersdarksurface-brightopacity-008);
+    border-bottom: 1px solid var(--color-border-default-default);
+    align-items: center;
+}
+
+/* Navigation Pill List */
+.booking .navigation-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: var(--size-space-200);
+    flex: 1;
+}
+
+/* Title Wrapper */
+.booking .title-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--size-space-200);
+    background-color: var(--color-background-brand-tertiary);
+    border-radius: var(--size-radius-200);
+}
+
+/* Title */
+.booking .title-4 {
+    font-family: var(--m3-display-small-font-family);
+    font-weight: var(--m3-display-small-font-weight);
+    color: var(--color-text-brand-on-brand-secondary);
+    font-size: var(--m3-display-small-font-size);
+    letter-spacing: var(--m3-display-small-letter-spacing);
+    line-height: var(--m3-display-small-line-height);
+    white-space: nowrap;
+    font-style: var(--m3-display-small-font-style);
+}
+
+/* Navigation Pill Button */
+.booking .navigation-pill-2 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--size-space-200);
+    border-radius: var(--size-radius-200);
+}
+
+/* Navigation Pill Title */
+.booking .title-5 {
+    font-family: var(--m3-display-small-font-family);
+    font-weight: var(--m3-display-small-font-weight);
+    color: var(--color-text-default-default);
+    font-size: var(--m3-display-small-font-size);
+    letter-spacing: var(--m3-display-small-letter-spacing);
+    line-height: var(--m3-display-small-line-height);
+    white-space: nowrap;
+    font-style: var(--m3-display-small-font-style);
+}
+
+/* List Item Text */
+.booking .list-item {
+    font-family: var(--body-base-font-family);
+    font-weight: var(--body-base-font-weight);
+    color: var(--color-text-default-default);
+    font-size: var(--body-base-font-size);
+    letter-spacing: var(--body-base-letter-spacing);
+    line-height: var(--body-base-line-height);
+    white-space: nowrap;
+    font-style: var(--body-base-font-style);
+}
+
+
+/* Authentication Header */
+.booking .header-auth {
+    display: flex;
+    align-items: center;
+}
+
+/* Button Styles */
+.booking .button {
+    all: unset;
+    box-sizing: border-box;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-family: "Roboto-Regular", Helvetica;
+    font-size: 36px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Image Styling */
+.header-img {
+    max-width: 100%;
+    height: 120px;
+    display: block;
+}
+
+/* Footer Styles */
+.booking .footer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1713px;
+    height: 270px;
+    align-items: flex-start;
+    gap: var(--size-space-400);
+    padding: var(--size-space-800) var(--size-space-800) var(--size-space-4000) var(--size-space-800);
+    bottom: 0;
+    left: 0;
+    background-color: var(--m3state-layersdarksurface-brightopacity-008);
+    border-top: 1px solid var(--color-border-default-default);
+    margin-top: 40px;
+}
+
+
+/* Footer Text */
+.booking .title-2 {
+    display: flex;
+    flex-direction: column;
+    width: 262px;
+    align-items: flex-start;
+    gap: var(--size-space-600);
+    position: relative;
+}
+
+/* Button List */
+.booking .button-list {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--size-space-400);
+    position: relative;
+}
+
+/* Text Link List */
+.booking .text-link-list {
+    display: flex;
+    flex-direction: column;
+    width: 262px;
+    align-items: flex-start;
+    gap: var(--size-space-300);
+    position: relative;
+}
+
+/* Strong Text Wrapper */
+.booking .text-strong-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 0px 0px var(--size-space-400) 0px;
+    position: relative;
+    width: 100%;
+}
+
+/* Strong Text */
+.booking .text-strong {
+    font-family: var(--body-strong-font-family);
+    font-weight: var(--body-strong-font-weight);
+    color: var(--color-text-default-default);
+    font-size: var(--body-strong-font-size);
+    letter-spacing: var(--body-strong-letter-spacing);
+    line-height: var(--body-strong-line-height);
+    white-space: nowrap;
+    font-style: var(--body-strong-font-style);
+}
+
+.navigation-pill-list {
+    display: flex;
+}
+
+.navigation-pill-2 {
+    margin-left: 20px;
+}
+
+.title-5 {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Стиль для календаря */
+.booking-screen {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.select-a-date {
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 170px;
+    color: #333;
+}
+
+/* Контейнер для календаря */
+.calendar-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.calendar {
+    width: 100%;
+    max-width: 350px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.month-year {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.chevron-parent {
+    display: flex;
+}
+
+.chevron {
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.chevron-child, .chevron-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    padding: 10px;
+}
+
+.cell, .cell1 {
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.cell7, .cell38 {
+    background-color: #f5f5f5;
+}
+
+.cell8.selected {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.cell8.today {
+    background-color: #2196F3;
+    color: white;
+}
+
+.row1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Выбор времени */
+.time-picker {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.dropdown-and-multiselect {
+    position: relative;
+    margin-right: 10px;
+}
+
+.selected-hour,
+.selected-minute,
+.selected-period {
+    display: inline-block;
+    font-size: 18px;
+    padding: 8px 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.dropdown-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    z-index: 10;
+}
+
+.dropdown-options.show {
+    display: block;
+}
+
+.dropdown-option {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.dropdown-option:hover {
+    background-color: #f5f5f5;
+}
+
+/* Стиль для кнопки "Book now" */
+.book-now {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.book-now:hover {
+    background-color: #45a049;
+}

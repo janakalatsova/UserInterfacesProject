@@ -1,0 +1,284 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e3e3e3;
+    color: #333;
+    display: flex;
+}
+
+main {
+    padding: 200px 20px 100px;
+    flex: 1;
+}
+
+.blog-title {
+    text-align: center;
+    font-size: 2em;
+}
+
+.blog-posts {
+    display: grid; /* добавлено */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 100px; /* добавлен отступ между карточками */
+    margin-top: 30px;
+    justify-content: center; /* чтобы карточки были по центру */
+}
+
+
+.blog-post {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    width: 400px;
+    min-height: 330px;
+    position: relative;
+}
+
+/* При раскрытии текста блок увеличивается */
+.blog-post.expanded {
+    min-height: 400px; /* или auto — если хочешь, чтобы блок увеличивался динамически */
+}
+
+
+.blog-post:hover {
+    transform: scale(1.05);
+}
+
+.blog-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.post-title {
+    font-size: 1.5em;
+    margin: 20px;
+}
+
+.post-excerpt {
+    font-size: 1em;
+    color: #555;
+    margin: 0 20px 20px;
+}
+
+.read-more {
+    display: inline-block;
+    font-weight: bold;
+    color: #007bff;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.full-text {
+    display: none;
+    padding: 0 20px 20px;
+    font-size: 1em;
+    color: #666;
+}
+
+.full-text-post {
+    width: 400px;
+    height: 330px;
+}
+
+/* Flexbox Layout for Header */
+.blogscreen .header {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1713px;
+    height: 178px;
+    gap: var(--size-space-600);
+    padding: var(--size-space-800);
+    position: absolute;
+    top: 0;
+    background-color: var(--m3state-layersdarksurface-brightopacity-008);
+    border-bottom: 1px solid var(--color-border-default-default);
+    align-items: center;
+}
+
+/* Navigation Pill List */
+.blogscreen .navigation-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: var(--size-space-200);
+    flex: 1;
+}
+
+/* Title Wrapper */
+.blogscreen .title-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--size-space-200);
+    background-color: var(--color-background-brand-tertiary);
+    border-radius: var(--size-radius-200);
+}
+
+/* Title */
+.blogscreen .title-4 {
+    font-family: var(--m3-display-small-font-family);
+    font-weight: var(--m3-display-small-font-weight);
+    color: var(--color-text-brand-on-brand-secondary);
+    font-size: var(--m3-display-small-font-size);
+    letter-spacing: var(--m3-display-small-letter-spacing);
+    line-height: var(--m3-display-small-line-height);
+    white-space: nowrap;
+    font-style: var(--m3-display-small-font-style);
+}
+
+/* Navigation Pill Button */
+.blogscreen .navigation-pill-2 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--size-space-200);
+    border-radius: var(--size-radius-200);
+}
+
+/* Navigation Pill Title */
+.blogscreen .title-5 {
+    font-family: var(--m3-display-small-font-family);
+    font-weight: var(--m3-display-small-font-weight);
+    color: var(--color-text-default-default);
+    font-size: var(--m3-display-small-font-size);
+    letter-spacing: var(--m3-display-small-letter-spacing);
+    line-height: var(--m3-display-small-line-height);
+    white-space: nowrap;
+    font-style: var(--m3-display-small-font-style);
+}
+
+/* Authentication Header */
+.blogscreen .header-auth {
+    display: flex;
+    align-items: center;
+}
+
+/* Button Styles */
+.blogscreen .button {
+    all: unset;
+    box-sizing: border-box;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-family: "Roboto-Regular", Helvetica;
+    font-size: 36px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Image Styling */
+.header-img {
+    max-width: 100%;
+    height: 120px;
+    display: block;
+}
+
+/* Footer Styles */
+.blogscreen .footer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1713px;
+    height: 270px;
+    align-items: flex-start;
+    gap: var(--size-space-400);
+    padding: var(--size-space-800) var(--size-space-800) var(--size-space-4000) var(--size-space-800);
+    bottom: 0;
+    left: 0;
+    background-color: var(--m3state-layersdarksurface-brightopacity-008);
+    border-top: 1px solid var(--color-border-default-default);
+    margin-top: 40px;
+}
+
+
+/* Footer Text */
+.blogscreen .title-2 {
+    display: flex;
+    flex-direction: column;
+    width: 262px;
+    align-items: flex-start;
+    gap: var(--size-space-600);
+    position: relative;
+}
+
+/* Button List */
+.blogscreen .button-list {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--size-space-400);
+    position: relative;
+}
+
+/* Text Link List */
+.blogscreen .text-link-list {
+    display: flex;
+    flex-direction: column;
+    width: 262px;
+    align-items: flex-start;
+    gap: var(--size-space-300);
+    position: relative;
+}
+
+/* Strong Text Wrapper */
+.blogscreen .text-strong-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 0px 0px var(--size-space-400) 0px;
+    position: relative;
+    width: 100%;
+}
+
+/* Strong Text */
+.blogscreen .text-strong {
+    font-family: var(--body-strong-font-family);
+    font-weight: var(--body-strong-font-weight);
+    color: var(--color-text-default-default);
+    font-size: var(--body-strong-font-size);
+    letter-spacing: var(--body-strong-letter-spacing);
+    line-height: var(--body-strong-line-height);
+    white-space: nowrap;
+    font-style: var(--body-strong-font-style);
+}
+
+/* List Item Text */
+.blogscreen .list-item {
+    font-family: var(--body-base-font-family);
+    font-weight: var(--body-base-font-weight);
+    color: var(--color-text-default-default);
+    font-size: var(--body-base-font-size);
+    letter-spacing: var(--body-base-letter-spacing);
+    line-height: var(--body-base-line-height);
+    white-space: nowrap;
+    font-style: var(--body-base-font-style);
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .blog-title {
+        font-size: 1.8em;
+    }
+
+    .post-title {
+        font-size: 1.4em;
+    }
+
+    .post-excerpt {
+        font-size: 0.95em;
+    }
+
+    .blogscreen .header,
+    .blogscreen .footer {
+        width: 100%;
+        padding: 20px;
+    }
+}
