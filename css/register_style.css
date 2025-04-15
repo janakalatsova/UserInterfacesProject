@@ -19,14 +19,13 @@
 .register .header {
     display: flex;
     flex-wrap: wrap;
-    width: 1500px;
+    width: 1200px;
     height: 178px;
     gap: var(--size-space-600);
     padding: var(--size-space-800);
     position: absolute;
     top: 0;
     background-color: var(--m3state-layersdarksurface-brightopacity-008);
-    border-bottom: 1px solid var(--color-border-default-default);
     align-items: center;
 }
 
@@ -139,6 +138,8 @@
 
 
 .register .button {
+    display: flex;
+    justify-content: center;
     width: 100%;
     padding: 14px;
     background-color: #4a6fa5;
