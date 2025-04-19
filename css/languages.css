@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+
+.lan .overlap-wrapper {
+    position: fixed; /* või absolute, kui ei taha, et see jääks scrollides paigale */
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.lan .overlap-2 {
+    display: flex;
+    width: 100%;
+    height: 130px;
+}
+
+.lan .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 88%;
+    padding: var(--size-space-800);
+    background-color: var(--m3state-layersdarksurface-brightopacity-008);
+}
+
+.header-img {
+    height: 120px;
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+    background-color: #aaa;
+    border-radius: 4px;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.languages-container {
+    max-width: 900px;
+    margin-top: 250px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+.languages-container h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.languages-container p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.language-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.language-card {
+    padding: 16px 24px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    font-size: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.language-card:hover {
+    background-color: #eaeaea;
+    transform: scale(1.05);
+}
+
+

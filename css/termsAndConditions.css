@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.terms-container {
+    max-width: 900px;
+    margin-top: 250px; /* pushes it down a bit */
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+}
+
+
+.terms .overlap-wrapper {
+    position: fixed; /* või absolute, kui ei taha, et see jääks scrollides paigale */
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.terms .overlap-2 {
+    display: flex;
+    width: 100%;
+    height: 130px;
+}
+
+.terms .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 88%;
+    padding: var(--size-space-800);
+    background-color: var(--m3state-layersdarksurface-brightopacity-008);
+}
+
+.header-img {
+    height: 120px;
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+    background-color: #aaa;
+    border-radius: 4px;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+.terms .terms-container h1 {
+    font-size: 32px;
+    margin-bottom: 24px;
+    color: #222;
+}
+
+.terms .terms-container h2 {
+    font-size: 22px;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+.terms .terms-container p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+

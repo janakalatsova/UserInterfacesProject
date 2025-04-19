@@ -19,7 +19,7 @@
 .register .header {
     display: flex;
     flex-wrap: wrap;
-    width: 1200px;
+    width: 1470px;
     height: 178px;
     gap: var(--size-space-600);
     padding: var(--size-space-800);
@@ -94,6 +94,8 @@
 /* Форма регистрации в стиле home screen */
 .register .form-register {
     width: 90%;
+    top: 140px;
+    position: relative;
     max-width: 600px;
     margin: 120px auto 50px;
     padding: 40px;
