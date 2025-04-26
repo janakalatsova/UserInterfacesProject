@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Booking Confirmation</title>
+  <link rel="stylesheet" href="../css/globals.css" />
+  <link rel="stylesheet" href="../css/styleguide.css" />
+  <link rel="stylesheet" href="../css/checkout_style.css" />
+  <script src="../js/confirmation.js" defer></script>
+</head>
+<body>
+<div class="checkout">
+  <div class="div">
+    <div class="overlap-wrapper">
+      <div class="overlap">
+        <header class="header">
+          <a href="../index.html">
+            <img class="header-img" src="../images/logo.png" alt="logo"/>
+          </a>
+          <div class="navigation-pill-list">
+            <div class="navigation-pill active"><div class="title-5">Contact</div></div>
+          </div>
+        </header>
+
+        <div class="confirmation-container">
+          <div class="confirmation-header">
+            <h1 class="confirmation-title">Booking Confirmation</h1>
+            <p class="confirmation-subtitle">Review your booking details and complete payment</p>
+          </div>
+
+          <div class="confirmation-content">
+            <div class="booking-info-section">
+              <h2 class="section-title">Your Booking</h2>
+              <div class="tutor-card">
+                <img class="tutor-image" src="../images/avatar.png" alt="Tutor Emily Carter" />
+                <div class="tutor-info">
+                  <h3 class="tutor-name">Emily Carter</h3>
+                  <p class="tutor-specialty">English Tutor</p>
+                  <p class="tutor-price">50 USD/hour</p>
+                </div>
+                <div class="booking-details">
+                  <p class="booking-date">
+                    <span class="detail-label">Date:</span>
+                    <span class="detail-value" id="confirmation-date"></span>
+                  </p>
+                  <p class="booking-time">
+                    <span class="detail-label">Time:</span>
+                    <span class="detail-value" id="confirmation-time"></span>
+                  </p>
+                </div>
+                <a href="booking_screen1.html" class="change-button">Change</a>
+              </div>
+            </div>
+
+            <div class="booking-info-section">
+              <h2 class="section-title">Payment Information</h2>
+              <form class="payment-form">
+                <div class="form-group">
+                  <label>Full name <span class="required">*</span></label>
+                  <input type="text" placeholder="Your full name" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <label>Phone number <span class="required">*</span></label>
+                  <input type="tel" placeholder="+1 (___) ___-____" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <label>Name on card <span class="required">*</span></label>
+                  <input type="text" placeholder="As shown on card" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <label>Card number <span class="required">*</span></label>
+                  <input type="text" placeholder="____ ____ ____ ____" class="form-input" />
+                </div>
+                <div class="form-row">
+                  <div class="form-group half-width">
+                    <label>Expiry date <span class="required">*</span></label>
+                    <input type="text" placeholder="MM/YY" class="form-input" />
+                  </div>
+                  <div class="form-group half-width">
+                    <label>CVV <span class="required">*</span></label>
+                    <input type="text" placeholder="123" class="form-input" />
+                  </div>
+                </div>
+                <a href="confirmation.html" type="submit" class="change-button">Confirm & Pay</a>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="title-2">
+          <div class="button-list">
+            <img class="header-img" src="/images/logo.png" />
+
+          </div>
+        </div>
+        <div class="text-link-list">
+          <div class="text-strong-wrapper">
+            <div class="div-wrapper"><div class="text-strong">About</div></div>
+          </div>
+          <a href="pages/whoAreWe.html" class="text-link-list-item"><div class="list-item">Who are we?</div></a>
+          <a href="pages/termsAndConditions.html" class="text-link-list-item"><div class="list-item">Terms & Conditions</div></a>
+          <a href="pages/privacyPolicy.html" class="text-link-list-item"><div class="list-item">Privacy policy</div></a>
+
+        </div>
+        <div class="text-link-list">
+          <div class="text-strong-wrapper">
+            <div class="div-wrapper"><div class="text-strong">Explore</div></div>
+          </div>
+          <a href="pages/languages.html" class="text-link-list-item"><div class="list-item">Languages</div></a>
+          <a href="pages/searchTutor.html" class="text-link-list-item"><div class="list-item">Tutors</div></a>
+        </div>
+        <div class="text-link-list">
+          <div class="text-strong-wrapper">
+            <div class="div-wrapper"><div class="text-strong">More</div></div>
+          </div>
+          <a href="pages/blog.html" class="text-link-list-item"><div class="list-item">Our blog</div></a>
+          <a href="pages/contact.html" class="text-link-list-item"><div class="list-item">Contact</div></a>
+          <a href="pages/qa.html" class="text-link-list-item"><div class="list-item">Q&amp;A</div></a>
+          <a href="pages/support.html" class="text-link-list-item"><div class="list-item">Support</div></a>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>
