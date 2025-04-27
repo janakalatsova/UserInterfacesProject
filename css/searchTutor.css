@@ -249,13 +249,7 @@ body {
     align-items: center;
 }
 
-.search-tutor .div-wrapper {
-    position: relative;
-    width: 123px;
-    height: 45px;
-    background-color: #d0cfcf;
-    border-radius: 28px;
-}
+
 
 .search-tutor .overlap-group-wrapper {
     display: flex;
@@ -409,6 +403,7 @@ body {
     align-self: stretch;
     width: 100%;
     flex: 0 0 auto;
+    font-weight: var(--body-strong-font-weight);
 }
 
 .search-tutor .text-strong-2 {
