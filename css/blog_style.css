@@ -177,9 +177,8 @@ main {
 
 /* Image Styling */
 .header-img {
-    max-width: 100%;
     height: 120px;
-    display: block;
+    display: flex;
 }
 
 /* Footer Styles */
