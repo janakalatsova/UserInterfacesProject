@@ -186,21 +186,15 @@ main {
     display: flex;
     flex-wrap: wrap;
     width: 1713px;
-    height: 468px;
+    height: 270px;
     align-items: flex-start;
     gap: var(--size-space-400);
-    padding: var(--size-space-800) var(--size-space-800) var(--size-space-4000)
-    var(--size-space-800);
-    position: absolute;
-    top: 0;
+    padding: var(--size-space-800) var(--size-space-800) var(--size-space-4000) var(--size-space-800);
+    bottom: 0;
     left: 0;
     background-color: var(--m3state-layersdarksurface-brightopacity-008);
-    border-top-width: 1px;
-    border-top-style: solid;
-    border-right-style: none;
-    border-bottom-style: none;
-    border-left-style: none;
-    border-color: var(--color-border-default-default);
+    border-top: 1px solid var(--color-border-default-default);
+    margin-top: 40px;
 }
 
 
