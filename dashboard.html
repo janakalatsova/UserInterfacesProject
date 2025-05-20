@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 30px;
+        }
+        .chart-container {
+            margin-bottom: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Tutoring Dashboard</h1>
+
+<!-- Chart 1: Tutors by Age and Gender -->
+<div class="chart-container">
+    <div id="genderAgeChart" style="width: 800px; height: 450px;"></div>
+    <p>Data source: <a href="https://www.consumeraffairs.com/education/tutoring-statistics.html#:~:text=As%20of%202022%2C%20approximately%20182%2C700,and%2062%2C200%20(34%25)%20men.&text=American%20tutors%20are%20most%20likely,ages%20of%2016%20and%2029.">Data USA, 2024</a></p>
+</div>
+
+<!-- Chart 2: Tutors by Race and Gender -->
+<div class="chart-container">
+    <div id="raceGenderChart" style="width: 800px; height: 450px;"></div>
+    <p>Data source: <a href="https://www.consumeraffairs.com/education/tutoring-statistics.html#:~:text=As%20of%202022%2C%20approximately%20182%2C700,and%2062%2C200%20(34%25)%20men.&text=American%20tutors%20are%20most%20likely,ages%20of%2016%20and%2029.">Data USA, 2024</a></p>
+</div>
+
+<!-- Chart 3: Tutors by Education Level -->
+<div class="chart-container">
+    <div id="educationGenderChart" style="width: 800px; height: 450px;"></div>
+    <p>Data source: <a href="https://www.consumeraffairs.com/education/tutoring-statistics.html#:~:text=As%20of%202022%2C%20approximately%20182%2C700,and%2062%2C200%20(34%25)%20men.&text=American%20tutors%20are%20most%20likely,ages%20of%2016%20and%2029.">Data USA, 2024</a></p>
+</div>
+
+<!-- Chart 4: Share of Hispanic Tutors by Ethnicity -->
+<div class="chart-container">
+    <div id="hispanicEthnicityChart" style="width: 800px; height: 500px;"></div>
+    <p>Data source: <a href="https://www.consumeraffairs.com/education/tutoring-statistics.html#:~:text=As%20of%202022%2C%20approximately%20182%2C700,and%2062%2C200%20(34%25)%20men.&text=American%20tutors%20are%20most%20likely,ages%20of%2016%20and%2029.">Data USA, 2024</a></p>
+</div>
+
+<script>
+    // Chart 1: Tutors by Age and Gender
+    fetch('tutors_by_age_gender.json')
+        .then(response => response.json())
+        .then(data => {
+            const chart = echarts.init(document.getElementById('genderAgeChart'));
+            const option = {
+                title: { text: 'Tutors in the U.S. by Age and Gender' },
+                tooltip: {
+                    trigger: 'axis',
+                    axisPointer: { type: 'shadow' }
+                },
+                legend: {
+                    data: ['Female tutors', 'Male tutors']
+                },
+                xAxis: {
+                    type: 'category',
+                    data: data.map(item => item.age_group),
+                    name: 'Age Group'
+                },
+                yAxis: {
+                    type: 'value',
+                    name: 'Number of Tutors'
+                },
+                series: [
+                    {
+                        name: 'Female tutors',
+                        type: 'bar',
+                        stack: 'total',
+                        itemStyle: { color: '#D94E4E' },
+                        data: data.map(item => item.female_tutors)
+                    },
+                    {
+                        name: 'Male tutors',
+                        type: 'bar',
+                        stack: 'total',
+                        itemStyle: { color: '#A7C6ED' },
+                        data: data.map(item => item.male_tutors)
+                    }
+                ],
+                animationDuration: 1000
+            };
+            chart.setOption(option);
+        });
+
+    // Chart 2: Tutors by Race and Gender
+    fetch('tutors_by_race_gender.json')
+        .then(response => response.json())
+        .then(data => {
+            const chart = echarts.init(document.getElementById('raceGenderChart'));
+            const option = {
+                title: { text: 'Tutors in the U.S. by Race and Gender' },
+                tooltip: {
+                    trigger: 'axis',
+                    axisPointer: { type: 'shadow' }
+                },
+                legend: {
+                    data: ['Female tutors', 'Male tutors']
+                },
+                xAxis: {
+                    type: 'value',
+                    name: 'Number of Tutors'
+                },
+                yAxis: {
+                    type: 'category',
+                    data: data.map(item => item.race),
+                    name: 'Race',
+                    axisLabel: { interval: 0 }
+                },
+                series: [
+                    {
+                        name: 'Female tutors',
+                        type: 'bar',
+                        stack: 'total',
+                        itemStyle: { color: '#D94E4E' },
+                        data: data.map(item => item.female_tutors)
+                    },
+                    {
+                        name: 'Male tutors',
+                        type: 'bar',
+                        stack: 'total',
+                        itemStyle: { color: '#A7C6ED' },
+                        data: data.map(item => item.male_tutors)
+                    }
+                ],
+                grid: {
+                    left: '100',
+                    right: '50',
+                    bottom: '50',
+                    containLabel: true
+                },
+                animationDuration: 1000
+            };
+            chart.setOption(option);
+        });
+
+    // Chart 3: Tutors by Education Level and Gender
+    fetch('tutors_by_education_gender.json')
+        .then(response => response.json())
+        .then(data => {
+            const chart = echarts.init(document.getElementById('educationGenderChart'));
+            const option = {
+                title: { text: 'Number of U.S. Tutors by Education Level' },
+                tooltip: {
+                    trigger: 'axis',
+                    axisPointer: { type: 'shadow' }
+                },
+                legend: {
+                    data: ['Female tutors', 'Male tutors']
+                },
+                xAxis: {
+                    type: 'value',
+                    name: 'Number of Tutors'
+                },
+                yAxis: {
+                    type: 'category',
+                    data: data.map(item => item.education_level),
+                    name: 'Education Level',
+                    axisLabel: { interval: 0 }
+                },
+                series: [
+                    {
+                        name: 'Female tutors',
+                        type: 'bar',
+                        stack: 'total',
+                        itemStyle: { color: '#D94E4E' },
+                        data: data.map(item => item.female_tutors)
+                    },
+                    {
+                        name: 'Male tutors',
+                        type: 'bar',
+                        stack: 'total',
+                        itemStyle: { color: '#A7C6ED' },
+                        data: data.map(item => item.male_tutors)
+                    }
+                ],
+                grid: {
+                    left: '100',
+                    right: '50',
+                    bottom: '50',
+                    containLabel: true
+                },
+                animationDuration: 1000
+            };
+            chart.setOption(option);
+        });
+
+    // Chart 4: Share of Hispanic Tutors by Ethnicity
+    fetch('hispanic_tutors_by_ethnicity.json')
+        .then(response => response.json())
+        .then(data => {
+            const chart = echarts.init(document.getElementById('hispanicEthnicityChart'));
+            const option = {
+                title: {
+                    text: 'Share of Hispanic Tutors by Ethnicity',
+                    left: 'center'
+                },
+                tooltip: {
+                    trigger: 'item',
+                    formatter: '{b}: {d}%'
+                },
+                legend: {
+                    orient: 'vertical',
+                    left: 'left',
+                    top: 'middle'
+                },
+                series: [
+                    {
+                        name: 'Ethnicity',
+                        type: 'pie',
+                        radius: '60%',
+                        data: data.map(item => ({
+                            value: item.value,
+                            name: item.ethnicity
+                        })),
+                        emphasis: {
+                            itemStyle: {
+                                shadowBlur: 10,
+                                shadowOffsetX: 0,
+                                shadowColor: 'rgba(0, 0, 0, 0.5)'
+                            }
+                        },
+                        label: {
+                            formatter: '{b}: {d}%',
+                            fontSize: 14
+                        },
+                        animationDuration: 1000
+                    }
+                ]
+            };
+            chart.setOption(option);
+        });
+
+</script>
+</body>
+</html>
