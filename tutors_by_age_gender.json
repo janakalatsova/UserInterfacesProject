@@ -1,0 +1,15 @@
+[
+  { "age_group": "16 to 19", "female_tutors": 19885, "male_tutors": 9697 },
+  { "age_group": "20 to 24", "female_tutors": 46098, "male_tutors": 27636 },
+  { "age_group": "25 to 29", "female_tutors": 9852, "male_tutors": 8327 },
+  { "age_group": "30 to 34", "female_tutors": 7019, "male_tutors": 4669 },
+  { "age_group": "35 to 39", "female_tutors": 5941, "male_tutors": 2381 },
+  { "age_group": "40 to 44", "female_tutors": 4980, "male_tutors": 2250 },
+  { "age_group": "45 to 49", "female_tutors": 3919, "male_tutors": 974 },
+  { "age_group": "50 to 54", "female_tutors": 4762, "male_tutors": 1110 },
+  { "age_group": "55 to 59", "female_tutors": 4636, "male_tutors": 1673 },
+  { "age_group": "60 to 64", "female_tutors": 5290, "male_tutors": 1253 },
+  { "age_group": "65 to 69", "female_tutors": 4093, "male_tutors": 788 },
+  { "age_group": "70 to 74", "female_tutors": 2805, "male_tutors": 846 },
+  { "age_group": "75 to 79", "female_tutors": 825, "male_tutors": 315 }
+]

@@ -1,0 +1,6 @@
+[
+  { "race": "White", "female_tutors": 77913, "male_tutors": 37353 },
+  { "race": "Asian", "female_tutors": 14408, "male_tutors": 9322 },
+  { "race": "Black", "female_tutors": 12156, "male_tutors": 6111 },
+  { "race": "Multiracial", "female_tutors": 8914, "male_tutors": 5530 }
+]

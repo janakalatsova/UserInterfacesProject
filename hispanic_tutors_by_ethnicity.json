@@ -1,0 +1,13 @@
+[
+  { "ethnicity": "Mexican", "value": 57 },
+  { "ethnicity": "Other Hispanic", "value": 11.1 },
+  { "ethnicity": "Puerto Rican", "value": 10.9 },
+  { "ethnicity": "Colombian", "value": 3.7 },
+  { "ethnicity": "Cuban", "value": 3.2 },
+  { "ethnicity": "Salvadoran", "value": 3.1 },
+  { "ethnicity": "Dominican", "value": 3 },
+  { "ethnicity": "Guatemalan", "value": 2.9 },
+  { "ethnicity": "Spaniard", "value": 2.3 },
+  { "ethnicity": "Ecuadorian", "value": 1.4 },
+  { "ethnicity": "Honduran", "value": 1.4 }
+]

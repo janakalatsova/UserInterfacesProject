@@ -1,0 +1,32 @@
+[
+  {
+    "education_level": "Less than high school",
+    "female_tutors": 6511,
+    "male_tutors": 2974
+  },
+  {
+    "education_level": "High school degree",
+    "female_tutors": 12073,
+    "male_tutors": 7232
+  },
+  {
+    "education_level": "Some college",
+    "female_tutors": 40584,
+    "male_tutors": 22571
+  },
+  {
+    "education_level": "Associate degree",
+    "female_tutors": 9309,
+    "male_tutors": 5214
+  },
+  {
+    "education_level": "Bachelor’s degree",
+    "female_tutors": 31405,
+    "male_tutors": 16503
+  },
+  {
+    "education_level": "Graduate degree",
+    "female_tutors": 20602,
+    "male_tutors": 7747
+  }
+]
